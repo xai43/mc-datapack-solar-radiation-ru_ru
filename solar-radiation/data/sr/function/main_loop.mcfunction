@@ -22,6 +22,7 @@ execute as @a[tag=!sr_dead] at @s if dimension minecraft:overworld if score $is_
 
 # Check for players equipment
 execute as @a[tag=!sr_dead,tag=not_covered] at @s if dimension minecraft:overworld run function sr:scripts/equipment_handler
+execute as @a[tag=!sr_dead,tag=not_covered] at @s if dimension minecraft:overworld run function sr:scripts/equipment_handler_create_mod
 
 #Update radiation exposure status
 execute as @a[tag=!sr_dead,tag=not_covered,tag=!sr_has_equipment] if score $is_day sr_boolean matches 1 run tag @s add sr_is_radiated
