@@ -25,6 +25,9 @@ schedule function sr:main_loop 1s
 # Initialize = true
 scoreboard players set $init sr_boolean 1
 
+#
+scoreboard objectives add sr_air dummy
+
 # Init message
 #tellraw @a [{"text":"Solar Radiation Datapack initialized.\nTo restart datapack, run the comand \"/function sr:restart_datapack\"", "color":"#77AAAA"}]
 tellraw @a [{"translate": "text.sr.initialized", "color":"#77AAAA"}]
